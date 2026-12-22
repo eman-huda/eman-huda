@@ -115,7 +115,8 @@ served    onnx -> fastapi -> react, in docker
 ```text
 ★  silver medal for academic excellence
 ★  dean's list, 4 times
-★  cgpa 3.48, fast-nuces islamabad
+★  ranking in the ICPC Asia Online Preliminary Contest
+★  Stipendium Hungaricum
 ```
 
 <br>
