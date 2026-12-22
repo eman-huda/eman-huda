@@ -14,7 +14,7 @@ i build ai agents, then try to break them.
 <sub>click a level to open it. bars show how far along each one is.</sub>
 
 <details open>
-<summary><code>★ boss</code> &nbsp;<b>final year project</b> &nbsp;·&nbsp; <code>[██████░░░░] building</code></summary>
+<summary><code>★ FYP</code> &nbsp;<b>greattest</b> &nbsp;·&nbsp; </summary>
 
 <br>
 
@@ -31,7 +31,7 @@ repo      private. ask me and i will walk you through it.
 </details>
 
 <details>
-<summary><code>01</code> &nbsp;<b>trialscreen</b> &nbsp;·&nbsp; <code>[██████████] shipped</code></summary>
+<summary><code>01</code> &nbsp;<b>trialscreen</b> &nbsp;·&nbsp; </summary>
 
 <br>
 
@@ -49,7 +49,7 @@ extras    51 tests, ieee report, gradio demo
 </details>
 
 <details>
-<summary><code>02</code> &nbsp;<b>travel agent testbed</b> &nbsp;·&nbsp; <code>[██████████] shipped</code></summary>
+<summary><code>02</code> &nbsp;<b>travel agent testbed</b> &nbsp;·&nbsp; </summary>
 
 <br>
 
@@ -65,7 +65,7 @@ why       it is the test subject for my final year project
 </details>
 
 <details>
-<summary><code>03</code> &nbsp;<b>experience vault</b> &nbsp;·&nbsp; <code>[████████░░] team project, ongoing</code></summary>
+<summary><code>03</code> &nbsp;<b>experience vault</b> &nbsp;·&nbsp; </summary>
 
 <br>
 
@@ -81,7 +81,7 @@ search    bm25 + embeddings
 </details>
 
 <details>
-<summary><code>04</code> &nbsp;<b>truck routing</b> &nbsp;·&nbsp; <code>[██████████] shipped</code></summary>
+<summary><code>04</code> &nbsp;<b>truck routing</b> &nbsp;·&nbsp; </summary>
 
 <br>
 
@@ -97,7 +97,7 @@ tests     73 backend tests
 </details>
 
 <details>
-<summary><code>05</code> &nbsp;<b>generative ai</b> &nbsp;·&nbsp; <code>[██████████] shipped</code></summary>
+<summary><code>05</code> &nbsp;<b>generative ai</b> &nbsp;·&nbsp;</summary>
 
 <br>
 
