@@ -142,7 +142,7 @@ served    onnx -> fastapi -> react, in docker
 
 ### the library
 
-<sub>every book is a project i worked on. click a book to open its repo, hover for a note.</sub>
+<sub>the top shelf is my ai work. the shelf below is what i built with other people. click a book to open its repo, hover for a note.</sub>
 
 <!-- library:start -->
 <!-- library:end -->
@@ -151,7 +151,12 @@ served    onnx -> fastapi -> react, in docker
 
 ### contributions
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of my GitHub contributions">
+<sub>every ripple is a day i shipped something.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eman-huda/eman-huda/output/ripple-dark.svg">
+  <img alt="my contributions as ripples on water" src="https://raw.githubusercontent.com/eman-huda/eman-huda/output/ripple.svg" width="100%">
+</picture>
 
 <br>
 
