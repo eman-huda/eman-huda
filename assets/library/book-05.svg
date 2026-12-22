@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="46" height="170" viewBox="0 0 46 170" shape-rendering="crispEdges" role="img" aria-label="Weather-aware truck routing">
-<rect x="2" y="42" width="42" height="128" fill="#b8f0c8" stroke="#4a1d6e" stroke-width="3"/>
-<rect x="2" y="51" width="42" height="5" fill="#000" opacity=".2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="170" viewBox="0 0 46 170" shape-rendering="crispEdges" role="img" aria-label="Generative AI systems">
+<rect x="2" y="52" width="42" height="118" fill="#ffc2d6" stroke="#4a1d6e" stroke-width="3"/>
+<rect x="2" y="61" width="42" height="5" fill="#000" opacity=".2"/>
 <rect x="2" y="156" width="42" height="5" fill="#000" opacity=".2"/>
-<text transform="translate(27 150) rotate(-90)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700" fill="#2a1840" textLength="88" lengthAdjust="spacingAndGlyphs">Truck routing</text>
+<text transform="translate(27 150) rotate(-90)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700" fill="#2a1840" textLength="78" lengthAdjust="spacingAndGlyphs">Generative AI</text>
 </svg>

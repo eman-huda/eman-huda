@@ -17,7 +17,7 @@
     "note": "Private repo. Ask me and I will walk you through it."
   },
   {
-    "shelf": 1,
+    "shelf": 0,
     "name": "TrialScreen",
     "color": "#ff9ccf",
     "h": 150,
@@ -31,7 +31,7 @@
     "link": "https://github.com/eman-huda/trialscreen"
   },
   {
-    "shelf": 1,
+    "shelf": 0,
     "name": "Travel agent",
     "color": "#a5d8ff",
     "h": 136,
@@ -45,7 +45,7 @@
     "link": "https://github.com/eman-huda/Travel-Booking-Agent"
   },
   {
-    "shelf": 1,
+    "shelf": 0,
     "name": "Experience Vault",
     "color": "#ffd9a0",
     "h": 144,
@@ -59,21 +59,7 @@
     "link": "https://github.com/Maryam-Faatima/Experience-Vault"
   },
   {
-    "shelf": 1,
-    "name": "Truck routing",
-    "color": "#b8f0c8",
-    "h": 128,
-    "locked": false,
-    "title": "Weather-aware truck routing",
-    "desc": "Compares three routes and picks the safest, using the forecast for the hour the truck actually arrives, including crosswind logic.",
-    "status": "Shipped. 73 backend tests.",
-    "tags": [
-      "Python"
-    ],
-    "link": "https://github.com/eman-huda/weather-aware-truck-routing"
-  },
-  {
-    "shelf": 1,
+    "shelf": 0,
     "name": "Generative AI",
     "color": "#ffc2d6",
     "h": 118,
@@ -87,141 +73,82 @@
     "link": "https://github.com/eman-huda/genai-models-playground"
   },
   {
-    "shelf": 2,
-    "name": "Quiz gen",
-    "color": "#e0c8ff",
-    "h": 112,
-    "locked": false,
-    "title": "Quiz generator",
-    "desc": "Reading-comprehension quizzes on the RACE dataset with classical ML, plus distractor and hint generation.",
-    "status": "Done.",
+    "shelf": 1,
+    "name": "Zyronest",
+    "color": "#a5d8ff",
+    "h": 132,
+    "locked": true,
+    "title": "Zyronest",
+    "desc": "Ongoing work with the Zyronest team.",
+    "status": "Ongoing. Private, so no link.",
     "tags": [
-      "Python"
+      "team"
     ],
-    "link": "https://github.com/eman-huda/quiz-generator-ai-project"
+    "link": null,
+    "note": "Private work. Ask me and I will tell you more."
   },
   {
-    "shelf": 2,
-    "name": "Arms graph",
-    "color": "#ffe08a",
+    "shelf": 1,
+    "name": "Bleat",
+    "color": "#ffc2d6",
     "h": 124,
     "locked": false,
-    "title": "Global arms transfers",
-    "desc": "SIPRI arms-trade data as a weighted directed graph with Louvain communities and an interactive network view.",
-    "status": "Done.",
+    "title": "Bleat_ChildSecuritySystem",
+    "desc": "",
+    "status": "Team project. I was the scrum master.",
     "tags": [
-      "HTML"
+      "Java"
     ],
-    "link": "https://github.com/eman-huda/Global_Arms_Transfer_Network"
+    "link": "https://github.com/Maryam-Faatima/Bleat_ChildSecuritySystem"
   },
   {
-    "shelf": 2,
-    "name": "TravelEase",
-    "color": "#9de0d8",
-    "h": 104,
-    "locked": false,
-    "title": "TravelEase",
-    "desc": "A travel management platform that connects travellers with tour operators.",
-    "status": "Done.",
-    "tags": [
-      "C#"
-    ],
-    "link": "https://github.com/eman-huda/TravelEase"
-  },
-  {
-    "shelf": 2,
-    "name": "Platformer",
-    "color": "#f9a8d4",
+    "shelf": 1,
+    "name": "Zoo system",
+    "color": "#b8f0c8",
     "h": 116,
     "locked": false,
-    "title": "2D platformer",
-    "desc": "A small Unity game written in C#.",
-    "status": "Done.",
+    "title": "ZooManagementSystem",
+    "desc": "",
+    "status": "Team project. I was the scrum master.",
     "tags": [
-      "ShaderLab"
+      "Java"
     ],
-    "link": "https://github.com/eman-huda/2D_Platformer_Game_Unity"
+    "link": "https://github.com/Maryam-Faatima/ZooManagementSystem"
   },
   {
-    "shelf": 2,
-    "name": "Roll-a-Ball",
-    "color": "#c7d2fe",
-    "h": 100,
-    "locked": false,
-    "title": "Roll_A_Ball",
-    "desc": "A Unity starter game.",
-    "status": "Done.",
-    "tags": [
-      "ShaderLab"
-    ],
-    "link": "https://github.com/eman-huda/Roll_A_Ball"
-  },
-  {
-    "shelf": 2,
-    "name": "Cisco labs",
-    "color": "#fde68a",
-    "h": 108,
-    "locked": false,
-    "title": "Cisco networking labs",
-    "desc": "VLSM, routing and NAT lab work.",
-    "status": "Done.",
-    "tags": [],
-    "link": "https://github.com/eman-huda/cisco-networking-vlsm-routing-nat"
-  },
-  {
-    "shelf": 3,
-    "name": "dijkstra-heap.",
+    "shelf": 1,
+    "name": "Hurriyet-e-Fa.",
     "color": "#ffb3da",
-    "h": 127,
+    "h": 109,
     "locked": false,
-    "title": "dijkstra-heap-benchmark",
-    "desc": "Binary, Fibonacci and Hollow heaps built from scratch in Python and benchmarked as priority queues for Dijkstra's algorithm on road networks.",
-    "status": "New arrival.",
-    "tags": [
-      "Python"
-    ],
-    "link": "https://github.com/eman-huda/dijkstra-heap-benchmark"
+    "title": "Hurriyet-e-Falasteen",
+    "desc": "A project by Maryam-Faatima.",
+    "status": "Contributed with Maryam-Faatima.",
+    "tags": [],
+    "link": "https://github.com/Maryam-Faatima/Hurriyet-e-Falasteen"
   },
   {
-    "shelf": 3,
-    "name": "healthcare-vo.",
+    "shelf": 1,
+    "name": "LexicalAnalyz.",
     "color": "#c9a2ff",
-    "h": 118,
-    "locked": false,
-    "title": "healthcare-voice-ai-agent",
-    "desc": "New repo. Details coming soon.",
-    "status": "New arrival.",
-    "tags": [
-      "Python"
-    ],
-    "link": "https://github.com/eman-huda/healthcare-voice-ai-agent"
-  },
-  {
-    "shelf": 3,
-    "name": "profile-card",
-    "color": "#a5d8ff",
     "h": 136,
     "locked": false,
-    "title": "profile-card",
-    "desc": "Responsive personal profile card with a light/dark toggle and an in-browser \"Ask my profile\" retrieval demo. Single-file HTML/CSS/JS, built with OpenAI Codex.",
-    "status": "New arrival.",
-    "tags": [
-      "HTML"
-    ],
-    "link": "https://github.com/eman-huda/profile-card"
+    "title": "LexicalAnalyzer",
+    "desc": "A project by Maryam-Faatima.",
+    "status": "Contributed with Maryam-Faatima.",
+    "tags": [],
+    "link": "https://github.com/Maryam-Faatima/LexicalAnalyzer"
   },
   {
-    "shelf": 3,
-    "name": "research-agent",
-    "color": "#b8f0c8",
-    "h": 127,
+    "shelf": 1,
+    "name": "ParallelKMeans",
+    "color": "#a5d8ff",
+    "h": 109,
     "locked": false,
-    "title": "research-agent",
-    "desc": "Multi-agent business research assistant powered by LangGraph, Gemini, and Tavily",
-    "status": "New arrival.",
-    "tags": [
-      "Python"
-    ],
-    "link": "https://github.com/eman-huda/research-agent"
+    "title": "ParallelKMeans",
+    "desc": "A project by Maryam-Faatima.",
+    "status": "Contributed with Maryam-Faatima.",
+    "tags": [],
+    "link": "https://github.com/Maryam-Faatima/ParallelKMeans"
   }
 ]
