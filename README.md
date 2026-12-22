@@ -115,8 +115,7 @@ served    onnx -> fastapi -> react, in docker
 ```text
 ★  silver medal for academic excellence
 ★  dean's list, 4 times
-★  ranking in the ICPC Asia Online Preliminary Contest
-★  Stipendium Hungaricum
+★  cgpa 3.48, fast-nuces islamabad
 ```
 
 <br>
@@ -138,6 +137,14 @@ served    onnx -> fastapi -> react, in docker
 
 <sub>tools</sub><br>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,unity&perline=6" alt="Git, GitHub, Docker, Linux, VS Code, Unity">
+
+<br>
+
+### the library
+
+<a href="https://eman-huda.github.io/eman-huda/library/"><img src="assets/library-preview.png" width="560" alt="a cosy pixel bookshelf where every book is one of my projects"></a>
+
+<sub>every book is a project. <a href="https://eman-huda.github.io/eman-huda/library/">walk in</a>.</sub>
 
 <br>
 

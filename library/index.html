@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eman's library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wall:#3a2a4f; --wall2:#42305a; --wood:#9a6a46; --wood-d:#6e4529; --floor:#5a3a2e; --floor2:#4d3126;
+  --cream:#fff1e0; --pink:#ff7ac6; --lilac:#c9a2ff; --ink:#2a1840; --glow:#ffd9a0;
+  --px:"Press Start 2P", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:#1f1430;color:var(--cream);font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;min-height:100vh;display:flex;justify-content:center;padding:16px}
+.room{width:100%;max-width:920px;position:relative;border:6px solid #120a1d;border-radius:6px;overflow:hidden;
+  background:
+   repeating-linear-gradient(90deg,transparent 0 38px,rgba(255,255,255,.035) 38px 40px),
+   linear-gradient(var(--wall),var(--wall2));
+  box-shadow:0 0 0 4px #2d1d42, 0 20px 60px rgba(0,0,0,.5)}
+/* lamp light */
+.room::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:5;
+  background:radial-gradient(circle at 86% 18%,rgba(255,217,160,.28),transparent 42%);animation:flick 5s steps(2,end) infinite}
+@keyframes flick{0%,100%{opacity:1}48%{opacity:.85}52%{opacity:1}}
+header{padding:22px 22px 0;display:flex;justify-content:space-between;gap:12px;align-items:flex-start;position:relative;z-index:2}
+h1{font:400 14px/1.6 var(--px);margin:0;color:var(--pink)}
+.sub{font-size:12px;color:var(--lilac);margin-top:8px}
+.window{width:112px;height:84px;border:6px solid var(--wood-d);background:linear-gradient(#1b1450,#34246e);position:relative;flex:none;overflow:hidden}
+.window::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:6px;background:var(--wood-d);transform:translateX(-50%)}
+.window i{position:absolute;width:4px;height:4px;background:#fff;animation:snow 4s linear infinite}
+@keyframes snow{from{transform:translateY(-6px)}to{transform:translateY(90px)}}
+.window b{position:absolute;right:12px;top:10px;width:14px;height:14px;background:#ffe9b0;border-radius:50%;box-shadow:-4px 0 0 #1b1450 inset}
+/* shelf unit */
+.case{margin:18px auto 0;width:calc(100% - 44px);background:var(--wood-d);padding:10px 10px 0;border:4px solid #4a2d19;position:relative;z-index:2}
+.shelf{display:flex;align-items:flex-end;gap:6px;min-height:150px;padding:8px 8px 0;border-bottom:12px solid var(--wood);background:rgba(0,0,0,.28);flex-wrap:wrap;margin-bottom:26px;position:relative}
+.shelf::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:4px;background:rgba(0,0,0,.25)}
+.label{font:400 9px/1 var(--px);color:var(--glow);opacity:.9;margin:-8px 0 6px;display:block;position:relative;z-index:2}
+.book{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:center;position:relative;width:46px;border:3px solid rgba(0,0,0,.55);border-bottom:0;transition:transform .12s steps(2,end)}
+.book:hover,.book:focus-visible{transform:translateY(-10px)}
+.book:focus-visible{outline:3px dashed var(--cream);outline-offset:3px}
+.book[aria-pressed="true"]{transform:translateY(-16px);box-shadow:0 0 0 3px var(--cream)}
+.book span{writing-mode:vertical-rl;transform:rotate(180deg);font:700 11px/1 ui-monospace,Consolas,monospace;color:var(--ink);padding:6px 0;max-height:100%;overflow:hidden;letter-spacing:.02em}
+.book::before,.book::after{content:"";position:absolute;left:0;right:0;height:5px;background:rgba(0,0,0,.22)}
+.book::before{top:9px}.book::after{bottom:9px}
+.book.locked{filter:saturate(.6)}
+.book.locked::marker{}
+.deco{align-self:flex-end;margin-left:auto;display:flex;gap:10px;align-items:flex-end}
+/* note card */
+.note{margin:6px 22px 0;background:var(--cream);color:var(--ink);padding:16px 18px;border:4px solid #120a1d;box-shadow:6px 6px 0 #120a1d;position:relative;z-index:3;transform:rotate(-.4deg);min-height:150px}
+.note h2{font:400 12px/1.6 var(--px);margin:0 0 8px;color:#9d174d}
+.note p{margin:6px 0;font-size:13px;line-height:1.55}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tag{background:var(--lilac);color:var(--ink);font-size:11px;padding:2px 7px;border:2px solid var(--ink)}
+.status{font-size:12px}
+.open{display:inline-block;margin-top:6px;background:var(--pink);color:var(--ink);font-weight:700;text-decoration:none;padding:7px 12px;border:3px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.open:hover{transform:translate(-1px,-1px)}
+.open[hidden]{display:none}
+/* floor */
+.floor{margin-top:0;padding:34px 22px 18px;background:repeating-linear-gradient(90deg,var(--floor) 0 60px,var(--floor2) 60px 62px);position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;min-height:150px}
+.rug{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);width:62%;height:70px;background:
+  repeating-linear-gradient(90deg,#ff7ac6 0 14px,#ffb3da 14px 28px);border:4px solid #8b1d5c;opacity:.9}
+.bear{position:relative;z-index:2;margin-left:34%}
+.hint{font-size:11px;color:var(--lilac);position:relative;z-index:4}
+a.back{color:var(--glow);font-size:11px;position:relative;z-index:2}
+@media (max-width:560px){h1{font-size:11px}.window{display:none}.bear{margin-left:0}.floor{flex-wrap:wrap;gap:12px}.rug{width:90%}}
+@media (prefers-reduced-motion:reduce){.room::before,.window i{animation:none}.book{transition:none}}
+</style>
+</head>
+<body>
+<div class="room">
+  <header>
+    <div>
+      <h1>EMAN'S LIBRARY</h1>
+      <div class="sub">every book is a project. pick one.</div>
+    </div>
+    <div class="window" aria-hidden="true"><b></b>
+      <i style="left:14px;animation-delay:0s"></i><i style="left:38px;animation-delay:1.2s"></i><i style="left:66px;animation-delay:2.1s"></i><i style="left:90px;animation-delay:.6s"></i>
+    </div>
+  </header>
+
+  <div class="case">
+    <span class="label">TOP SHELF</span>
+    <div class="shelf" id="s0"></div>
+    <span class="label">FEATURED</span>
+    <div class="shelf" id="s1"></div>
+    <span class="label">SIDE QUESTS</span>
+    <div class="shelf" id="s2"></div>
+    <span class="label" id="l3" hidden>NEW ARRIVALS</span>
+    <div class="shelf" id="s3" hidden></div>
+  </div>
+
+  <div class="note" id="note" aria-live="polite"></div>
+  <div class="hint" style="padding:12px 22px 0">tip: books lift up when you hover them.</div>
+
+  <div class="floor">
+    <div></div>
+    <div class="rug" aria-hidden="true"></div>
+    <svg class="bear" width="72" height="72" viewBox="0 0 96 90" shape-rendering="crispEdges" role="img" aria-label="pixel polar bear reading on the rug">
+      <g id="bear"></g>
+    </svg>
+    <a class="back" href="https://github.com/eman-huda">github.com/eman-huda</a>
+  </div>
+</div>
+
+<script>
+const FALLBACK=[
+ {shelf:0,name:"GreatTest",color:"#c9a2ff",h:128,locked:true,title:"Final year project: GreatTest",
+  desc:"An agentic testing framework for conversational AI. One agent plays the user, checks the answers and reports what failed.",
+  status:"In progress. Done so far: adapter, test generator, persona simulator, reproducibility study.",tags:["agents","testing","LLM"],link:null,note:"Private repo. Ask me and I will walk you through it."},
+ {shelf:1,name:"TrialScreen",color:"#ff9ccf",h:150,title:"TrialScreen",
+  desc:"A small open model that screens patients for clinical trials and cites the sentences behind each decision.",
+  status:"Shipped. Accuracy 0.165 to 0.743 on a held-out split, KV-cache decoder up to 10.1x faster.",tags:["PyTorch","LoRA","Gradio"],link:"https://github.com/eman-huda/trialscreen"},
+ {shelf:1,name:"Travel agent",color:"#a5d8ff",h:136,title:"AI travel agent testbed",
+  desc:"A LangGraph travel agent on real flight, hotel and weather data, with sandboxed bookings, traced tool calls and failure injection.",
+  status:"Shipped. It is the test subject for my final year project.",tags:["LangGraph","FastAPI","Docker"],link:"https://github.com/eman-huda/Travel-Booking-Agent"},
+ {shelf:1,name:"Experience Vault",color:"#ffd9a0",h:144,title:"Experience Vault",
+  desc:"A CV builder that refuses to make things up. Team of 3. My part: the RAG pipeline and the GitHub-sync tool calling.",
+  status:"Team project. The groundedness auditor blocked 30 of 30 injected fake claims.",tags:["RAG","React","Docker"],link:"https://github.com/Maryam-Faatima/Experience-Vault"},
+ {shelf:1,name:"Truck routing",color:"#b8f0c8",h:128,title:"Weather-aware truck routing",
+  desc:"Compares three routes and picks the safest, using the forecast for the hour the truck actually arrives, including crosswind logic.",
+  status:"Shipped. 73 backend tests.",tags:["Django","React"],link:"https://github.com/eman-huda/weather-aware-truck-routing"},
+ {shelf:1,name:"Generative AI",color:"#ffc2d6",h:118,title:"Generative AI systems",
+  desc:"Denoising autoencoders, a mixture of experts and a face-to-sketch conditional GAN, served from ONNX models.",
+  status:"Shipped.",tags:["ONNX","FastAPI","GAN"],link:"https://github.com/eman-huda/genai-assignment1"},
+ {shelf:2,name:"Quiz gen",color:"#e0c8ff",h:112,title:"Quiz generator",
+  desc:"Reading-comprehension quizzes on the RACE dataset with classical ML, plus distractor and hint generation.",
+  status:"Done.",tags:["scikit-learn","Streamlit"],link:"https://github.com/eman-huda/quiz-generator-ai-project"},
+ {shelf:2,name:"Arms graph",color:"#ffe08a",h:124,title:"Global arms transfers",
+  desc:"SIPRI arms-trade data as a weighted directed graph with Louvain communities and an interactive network view.",
+  status:"Done.",tags:["graphs","Python"],link:"https://github.com/eman-huda/Global_Arms_Transfer_Network"},
+ {shelf:2,name:"TravelEase",color:"#9de0d8",h:104,title:"TravelEase",
+  desc:"A travel management platform that connects travellers with tour operators.",
+  status:"Done.",tags:["C#","WinForms"],link:"https://github.com/eman-huda/TravelEase"},
+ {shelf:2,name:"Platformer",color:"#f9a8d4",h:116,title:"2D platformer",
+  desc:"A small Unity game written in C#.",status:"Done.",tags:["Unity","C#"],link:"https://github.com/eman-huda/2D_Platformer_Game_Unity"},
+ {shelf:2,name:"Roll-a-Ball",color:"#c7d2fe",h:100,title:"Roll-a-Ball",
+  desc:"A Unity starter game.",status:"Done.",tags:["Unity","C#"],link:"https://github.com/eman-huda/Roll_A_Ball"},
+ {shelf:2,name:"Cisco labs",color:"#fde68a",h:108,title:"Cisco networking labs",
+  desc:"VLSM, routing and NAT lab work.",status:"Done.",tags:["networking"],link:"https://github.com/eman-huda/cisco-networking-vlsm-routing-nat"}
+];
+const $=s=>document.querySelector(s), note=$("#note");
+function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function show(p,btn){
+  document.querySelectorAll(".book").forEach(b=>b.setAttribute("aria-pressed",b===btn));
+  note.innerHTML=`<h2>${esc(p.title)}</h2><p>${esc(p.desc)}</p><p class="status">${esc(p.status)}</p>
+   <div class="tags">${p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`+
+   (p.link?`<a class="open" href="${p.link}" target="_blank" rel="noopener">open repo &rarr;</a>`:`<p><b>${esc(p.note||"")}</b></p>`);
+}
+const px=(g,q,cols)=>g.map((r,y)=>[...r].map((c,x)=>c==="."?"":`<rect x="${x*q}" y="${y*q}" width="${q}" height="${q}" fill="${cols[c]}"/>`).join("")).join("");
+const plant=px([".G.G.G.","GGGGGGG",".GGGGG.","..PPP..","..PPP..",".PPPPP."],6,{G:"#6bd68b",P:"#c0714a"});
+const lamp=px(["..YYY..",".YYYYY.","YYYYYYY","...B...","...B...","..BBB.."],6,{Y:"#ffd9a0",B:"#8b5a3c"});
+function render(list){
+  ["s0","s1","s2","s3"].forEach(id=>{document.getElementById(id).innerHTML=""});
+  list.forEach(p=>{
+    const b=document.createElement("button");b.className="book"+(p.locked?" locked":"");
+    b.style.height=(p.h||120)+"px";b.style.background=p.color||"#e0c8ff";b.setAttribute("aria-pressed","false");
+    b.setAttribute("aria-label",p.title+(p.locked?" (private)":""));
+    b.innerHTML=`<span>${esc(p.name)}</span>`;
+    b.onclick=()=>show(p,b);
+    document.getElementById("s"+p.shelf).appendChild(b);
+  });
+  const s3=document.getElementById("s3"),has=s3.children.length>0;
+  s3.hidden=!has;document.getElementById("l3").hidden=!has;
+  const deco=document.createElement("div");deco.className="deco";
+  deco.innerHTML=`<svg width="42" height="36" viewBox="0 0 42 36" shape-rendering="crispEdges">${plant}</svg><svg width="42" height="36" viewBox="0 0 42 36" shape-rendering="crispEdges">${lamp}</svg>`;
+  document.getElementById("s0").appendChild(deco);
+  const first=document.querySelectorAll(".book")[1]||document.querySelector(".book");
+  const idx=[...document.querySelectorAll(".book")].indexOf(first);
+  if(first)show(list[idx],first);
+}
+const g=["...OOO....OOO...","..OPPPO..OPPPO..","..OPPPOOOOPPPO..","..OWWWWWWWWWWO..",".OWWWWWWWWWWWWO.",".OWWEWWWWWWEWWO.",".OWWWWWWWWWWWWO.",".OWBBWWNNWWBBWO.",".OWWWWWNNWWWWWO.","..OWWWWWMMWWWWO.","...OOOOOOOOOOO..","..SSSSSSSSSSSS..","..SSSSSSSSSSSS..","..OOOOOOOOOOOO.."];
+const c={O:"#4a1d6e",W:"#fff",P:"#ff9ccf",B:"#ffb3da",N:"#4a1d6e",M:"#4a1d6e",S:"#ff4fa8",E:"#4a1d6e"};
+$("#bear").innerHTML=px(g,6,c)+`<rect x="30" y="66" width="36" height="18" fill="#fff1e0" stroke="#4a1d6e" stroke-width="3"/><rect x="46" y="66" width="4" height="18" fill="#4a1d6e"/>`;
+render(FALLBACK);
+// live data: projects.json is rebuilt daily from the GitHub API
+fetch("projects.json",{cache:"no-cache"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d&&d.length)render(d)}).catch(()=>{});
+</script>
+</body>
+</html>

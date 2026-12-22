@@ -1,0 +1,40 @@
+{
+  "owner": "eman-huda",
+  "profileRepo": "eman-huda",
+  "projects": [
+    { "repo": null, "shelf": 0, "name": "GreatTest", "color": "#c9a2ff", "h": 128, "locked": true,
+      "title": "Final year project: GreatTest",
+      "desc": "An agentic testing framework for conversational AI. One agent plays the user, checks the answers and reports what failed.",
+      "status": "In progress. Done so far: adapter, test generator, persona simulator, reproducibility study.",
+      "tags": ["agents", "testing", "LLM"], "note": "Private repo. Ask me and I will walk you through it." },
+
+    { "repo": "eman-huda/trialscreen", "shelf": 1, "name": "TrialScreen", "color": "#ff9ccf", "h": 150,
+      "desc": "A small open model that screens patients for clinical trials and cites the sentences behind each decision.",
+      "status": "Shipped. Accuracy 0.165 to 0.743 on a held-out split, KV-cache decoder up to 10.1x faster." },
+    { "repo": "eman-huda/Travel-Booking-Agent", "shelf": 1, "name": "Travel agent", "color": "#a5d8ff", "h": 136, "title": "AI travel agent testbed",
+      "desc": "A LangGraph travel agent on real flight, hotel and weather data, with sandboxed bookings, traced tool calls and failure injection.",
+      "status": "Shipped. It is the test subject for my final year project." },
+    { "repo": "Maryam-Faatima/Experience-Vault", "shelf": 1, "name": "Experience Vault", "color": "#ffd9a0", "h": 144,
+      "desc": "A CV builder that refuses to make things up. Team of 3. My part: the RAG pipeline and the GitHub-sync tool calling.",
+      "status": "Team project. The groundedness auditor blocked 30 of 30 injected fake claims." },
+    { "repo": "eman-huda/weather-aware-truck-routing", "shelf": 1, "name": "Truck routing", "color": "#b8f0c8", "h": 128, "title": "Weather-aware truck routing",
+      "desc": "Compares three routes and picks the safest, using the forecast for the hour the truck actually arrives, including crosswind logic.",
+      "status": "Shipped. 73 backend tests." },
+    { "repo": "eman-huda/genai-assignment1", "shelf": 1, "name": "Generative AI", "color": "#ffc2d6", "h": 118, "title": "Generative AI systems",
+      "desc": "Denoising autoencoders, a mixture of experts and a face-to-sketch conditional GAN, served from ONNX models.",
+      "status": "Shipped." },
+
+    { "repo": "eman-huda/quiz-generator-ai-project", "shelf": 2, "name": "Quiz gen", "color": "#e0c8ff", "h": 112, "title": "Quiz generator",
+      "desc": "Reading-comprehension quizzes on the RACE dataset with classical ML, plus distractor and hint generation.", "status": "Done." },
+    { "repo": "eman-huda/Global_Arms_Transfer_Network", "shelf": 2, "name": "Arms graph", "color": "#ffe08a", "h": 124, "title": "Global arms transfers",
+      "desc": "SIPRI arms-trade data as a weighted directed graph with Louvain communities and an interactive network view.", "status": "Done." },
+    { "repo": "eman-huda/TravelEase", "shelf": 2, "name": "TravelEase", "color": "#9de0d8", "h": 104,
+      "desc": "A travel management platform that connects travellers with tour operators.", "status": "Done." },
+    { "repo": "eman-huda/2D_Platformer_Game_Unity", "shelf": 2, "name": "Platformer", "color": "#f9a8d4", "h": 116, "title": "2D platformer",
+      "desc": "A small Unity game written in C#.", "status": "Done." },
+    { "repo": "eman-huda/Roll_A_Ball", "shelf": 2, "name": "Roll-a-Ball", "color": "#c7d2fe", "h": 100,
+      "desc": "A Unity starter game.", "status": "Done." },
+    { "repo": "eman-huda/cisco-networking-vlsm-routing-nat", "shelf": 2, "name": "Cisco labs", "color": "#fde68a", "h": 108, "title": "Cisco networking labs",
+      "desc": "VLSM, routing and NAT lab work.", "status": "Done." }
+  ]
+}
