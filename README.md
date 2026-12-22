@@ -142,9 +142,10 @@ served    onnx -> fastapi -> react, in docker
 
 ### the library
 
-<a href="https://eman-huda.github.io/eman-huda/library/"><img src="assets/library-preview.png" width="560" alt="a cosy pixel bookshelf where every book is one of my projects"></a>
+<sub>every book is a project i worked on. click a book to open its repo, hover for a note.</sub>
 
-<sub>every book is a project. <a href="https://eman-huda.github.io/eman-huda/library/">walk in</a>.</sub>
+<!-- library:start -->
+<!-- library:end -->
 
 <br>
 

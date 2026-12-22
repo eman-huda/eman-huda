@@ -2,6 +2,7 @@
 // - Matches each configured project by repo ID, so a renamed repo keeps its book and gets the new name and link.
 // - Any public, non-fork repo you own that is not in the config shows up on the "new arrivals" shelf.
 import fs from "node:fs";
+import path from "node:path";
 
 const API = process.env.API_BASE || "https://api.github.com";
 const TOKEN = process.env.GITHUB_TOKEN;
@@ -77,6 +78,49 @@ for (const r of owned) {
     desc: r.description || "New repo. Details coming soon.", status: "New arrival.",
     tags: [r.language, ...(r.topics || [])].filter(Boolean).slice(0, 4), link: r.html_url });
   n++;
+}
+
+
+// ---------- README bookshelf: one small linked image per book ----------
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const dir = "assets/library";
+fs.mkdirSync(dir, { recursive: true });
+for (const f of fs.readdirSync(dir)) if (f.startsWith("book-") || f === "plank.svg") fs.unlinkSync(path.join(dir, f));
+const W = 46, H = 170;
+function spine(b) {
+  const h = Math.min(H - 6, b.h || 120), y = H - h;
+  const label = esc(b.name);
+  const dash = b.locked ? ' stroke-dasharray="4 3"' : "";
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" shape-rendering="crispEdges" role="img" aria-label="${esc(b.title)}">
+<rect x="2" y="${y}" width="${W - 4}" height="${h}" fill="${b.color}" stroke="#4a1d6e" stroke-width="3"${dash}/>
+<rect x="2" y="${y + 9}" width="${W - 4}" height="5" fill="#000" opacity=".2"/>
+<rect x="2" y="${H - 14}" width="${W - 4}" height="5" fill="#000" opacity=".2"/>
+<text transform="translate(${W / 2 + 4} ${H - 20}) rotate(-90)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700" fill="#2a1840" textLength="${Math.min(h - 40, label.length * 7.4)}" lengthAdjust="spacingAndGlyphs">${label}</text>
+</svg>`;
+}
+fs.writeFileSync(path.join(dir, "plank.svg"), `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="14" viewBox="0 0 900 14" preserveAspectRatio="none"><rect width="900" height="14" fill="#9a6a46"/><rect y="10" width="900" height="4" fill="#6e4529"/></svg>`);
+const shelfNames = ["top shelf", "featured", "side quests", "new arrivals"];
+let html = "";
+let bookNo = 0;
+for (let s = 0; s < 4; s++) {
+  const row = out.filter(b => b.shelf === s);
+  if (!row.length) continue;
+  html += `<sub>${shelfNames[s]}</sub><br>\n`;
+  for (const b of row) {
+    const file = `book-${String(++bookNo).padStart(2, "0")}.svg`;
+    fs.writeFileSync(path.join(dir, file), spine(b));
+    const tip = esc(`${b.title}: ${b.desc} ${b.status || ""}`.trim());
+    const img = `<img src="assets/library/${file}" width="${W}" height="${H}" alt="${esc(b.title)}" title="${tip}">`;
+    html += b.link ? `<a href="${b.link}" title="${tip}">${img}</a>` : img;
+    html += "\n";
+  }
+  if (s === 0) html += `<img src="assets/bear.svg" width="44" alt="" align="bottom">\n`;
+  html += `<br><img src="assets/library/plank.svg" width="100%" height="14" alt="">\n\n`;
+}
+const readme = fs.readFileSync("README.md", "utf8");
+const A = "<!-- library:start -->", B = "<!-- library:end -->";
+if (readme.includes(A) && readme.includes(B)) {
+  fs.writeFileSync("README.md", readme.slice(0, readme.indexOf(A) + A.length) + "\n" + html + readme.slice(readme.indexOf(B)));
 }
 
 fs.writeFileSync(outPath, JSON.stringify(out, null, 2) + "\n");
