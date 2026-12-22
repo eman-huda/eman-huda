@@ -110,6 +110,40 @@ served    onnx -> fastapi -> react, in docker
 
 </details>
 
+### trophies
+
+```text
+★  silver medal for academic excellence
+★  dean's list, 4 times
+★  cgpa 3.48, fast-nuces islamabad
+```
+
+<br>
+
+### tech arsenal
+
+<sub>languages</sub><br>
+<img src="https://skillicons.dev/icons?i=py,cpp,cs,js,ts,java&perline=6" alt="Python, C++, C#, JavaScript, TypeScript, Java">
+
+<sub>ai / ml</sub><br>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=3" alt="PyTorch, TensorFlow, OpenCV">
+<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge" alt="LangChain">
+<img src="https://img.shields.io/badge/LANGGRAPH-FF6B6B?style=for-the-badge" alt="LangGraph">
+<img src="https://img.shields.io/badge/HUGGING_FACE-FFD21E?style=for-the-badge&logoColor=black" alt="Hugging Face">
+<img src="https://img.shields.io/badge/GEMINI-8E75B2?style=for-the-badge" alt="Gemini">
+
+<sub>web and backend</sub><br>
+<img src="https://skillicons.dev/icons?i=react,fastapi,django,html,css&perline=5" alt="React, FastAPI, Django, HTML, CSS">
+
+<sub>tools</sub><br>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,unity&perline=6" alt="Git, GitHub, Docker, Linux, VS Code, Unity">
+
+<br>
+
+### contributions
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of my GitHub contributions">
+
 <br>
 
 <sub>side quests: [quiz generator](https://github.com/eman-huda/quiz-generator-ai-project) · [arms-transfer graph](https://github.com/eman-huda/Global_Arms_Transfer_Network) · [unity games](https://github.com/eman-huda/2D_Platformer_Game_Unity) · [networking labs](https://github.com/eman-huda/cisco-networking-vlsm-routing-nat)</sub>
