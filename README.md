@@ -121,13 +121,13 @@ served    onnx -> fastapi -> react, in docker
 
 <br>
 
-### trophies
+### experiences
 
 ```text
-★  silver medal for academic excellence
-★  dean's list, 4 times
-★  ranking in the ICPC Asia Online Preliminary Contest 
-★  stipendium hungaricum 2023
+★  R&D intern at Protect Lab
+★  AI Intern at Techland
+★  Zyronest
+★  TA/LD at Nuces
 ```
 
 <br>
