@@ -181,8 +181,6 @@ served    onnx -> fastapi -> react, in docker
 
 ### contributions
 
-<sub>every ripple is a day i shipped something.</sub>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eman-huda/eman-huda/output/ripple-dark.svg">
   <img alt="my contributions as ripples on water" src="https://raw.githubusercontent.com/eman-huda/eman-huda/output/ripple.svg" width="100%">
