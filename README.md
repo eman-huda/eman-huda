@@ -179,8 +179,6 @@ served    onnx -> fastapi -> react, in docker
 
 <br>
 
-<sub>side quests: [quiz generator](https://github.com/eman-huda/quiz-generator-ai-project) · [arms-transfer graph](https://github.com/eman-huda/Global_Arms_Transfer_Network) · [unity games](https://github.com/eman-huda/2D_Platformer_Game_Unity) · [networking labs](https://github.com/eman-huda/cisco-networking-vlsm-routing-nat)</sub>
-
 <br>
 
 <p align="center">
