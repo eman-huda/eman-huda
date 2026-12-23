@@ -121,6 +121,17 @@ served    onnx -> fastapi -> react, in docker
 
 <br>
 
+### trophies
+
+```text
+★  silver medal for academic excellence
+★  dean's list, 4 times
+★  ranking in the ICPC Asia Online Preliminary Contest 
+★  stipendium hungaricum 2023
+```
+
+<br>
+
 ### tech arsenal
 
 <sub>languages</sub><br>
