@@ -11,7 +11,7 @@ i build ai agents, then try to break them.
 
 ### pick a level
 
-<sub>click a level to open it. bars show how far along each one is.</sub>
+<sub>click a level to open it.</sub>
 
 <details>
 <summary><code>★ FYP</code> &nbsp;<b>greattest</b> &nbsp;·&nbsp; </summary>
