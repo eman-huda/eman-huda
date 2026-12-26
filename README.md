@@ -187,9 +187,6 @@ served    onnx -> fastapi -> react, in docker
 </picture>
 
 <br>
-
-<br>
-
 <p align="center">
   <img src="assets/bear.svg" width="44" alt=""><br>
   <sub>thanks for stopping by.</sub>
