@@ -9,8 +9,6 @@ i build ai agents, then try to break them.
 
 <br>
 
-<img src="assets/bear.svg" align="right" width="84" alt="">
-
 ### pick a level
 
 <sub>click a level to open it.</sub>
