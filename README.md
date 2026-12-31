@@ -5,7 +5,7 @@
 final-year cs student at fast-nuces islamabad.
 i build ai agents, then try to break them.
 
-[linkedin](https://linkedin.com/in/eman-ul-huda-2a8011250) · [email](mailto:emanhuda79@gmail.com) · rawalpindi, pk
+[linkedin](https://linkedin.com/in/eman-ul-huda-2a8011250) · [email](mailto:emanhuda79@gmail.com) · pakistan
 
 <br>
 
